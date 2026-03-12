@@ -1,70 +1,96 @@
-# Getting Started with Create React App
+# Student Record Management System (React JS)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Description
 
-## Available Scripts
+The Student Record Management System is a simple React JS application that allows users to manage student records. The application demonstrates basic CRUD (Create, Read, Update, Delete) operations using React functional components and the useState hook.
 
-In the project directory, you can run:
+Users can add new student records, update existing records, delete records, and view all students in a table layout.
 
-### `npm start`
+This project was developed as part of a React JS assignment to practice controlled forms, state management, and component-based development.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Technologies Used
 
-### `npm test`
+* React JS
+* JavaScript (ES6)
+* CSS
+* HTML
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* Add new student records
+* View all student records
+* Update existing student details
+* Delete student records
+* Form validation for empty input fields
+* Display student data in a table format
+* Use of unique keys while rendering lists
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Learning Outcomes
 
-### `npm run eject`
+This project helped in understanding the following React concepts:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* CRUD operations in React
+* State management using useState
+* Controlled form components
+* Working with arrays and objects in state
+* Component reusability
+* Rendering lists with unique keys
+* Basic UI styling using CSS
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```
+student-record-management
 
-## Learn More
+public
+ └ index.html
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+src
+ ├ index.js
+ ├ App.js
+ ├ App.css
+ ├ StudentForm.js
+ └ StudentTable.js
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+package.json
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## How to Run the Project
 
-### Analyzing the Bundle Size
+1. Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```
+npm install
+```
 
-### Making a Progressive Web App
+2. Start the development server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```
+npm start
+```
 
-### Advanced Configuration
+3. Open the application in your browser
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```
+http://localhost:3000
+```
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Author
 
-### `npm run build` fails to minify
+Student Name: ___________________
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Course: ___________________
+
+Assignment: React CRUD Application
